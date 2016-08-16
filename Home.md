@@ -1,1 +1,1 @@
-Welcome to the mattymaloney.github.io wiki!
+Notes from my first experience with Linux From Scratch.
