@@ -18,3 +18,4 @@ Notes from my first experience with Linux From Scratch.
 
 [BusyBox](https://busybox.net/)
 
+[How can I add a new operating system boot entry to the GRUB2 menu? - Ask Ubuntu](http://askubuntu.com/questions/400886/how-can-i-add-a-new-operating-system-boot-entry-to-the-grub2-menu)
